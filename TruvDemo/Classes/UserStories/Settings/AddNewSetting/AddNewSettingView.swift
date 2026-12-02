@@ -17,6 +17,8 @@ struct AddNewSettingView: View {
 
     var body: some View {
         VStack {
+            KeysWarningView()
+                .padding(.top, 8)
             createEnvironmentView()
             createStandView()
             createCliendIdView()

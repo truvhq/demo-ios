@@ -48,6 +48,7 @@ enum L10n {
     static let clientId = "Client ID"
 
     static let accessKey = "Access Key"
+    static let keysWarning = "Demo only. A real app must never contain Truv API keys or ask users for them: keep the keys on your backend."
     static let keyName = "Key Name"
     static let stand = "Stand"
     static let configurations = "Configurations"

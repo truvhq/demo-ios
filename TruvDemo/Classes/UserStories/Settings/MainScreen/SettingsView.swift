@@ -18,6 +18,8 @@ struct SettingsView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading) {
+                KeysWarningView()
+                    .padding(.horizontal, 16)
                 makeConfigurationsTitleView()
                 makeSelectionView()
             }
@@ -34,5 +36,17 @@ struct SettingsView: View {
     private func makeSelectionView() -> some View {
         SettingsProfileSelectionView(dataItem: viewModel.selectionViewDataItem)
             .animation(.easeIn, value: viewModel.selectionViewDataItem.items)
+    }
+}
+
+struct KeysWarningView: View {
+    var body: some View {
+        Label(L10n.keysWarning, systemImage: "exclamationmark.triangle.fill")
+            .font(.footnote)
+            .foregroundColor(.primary)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(12)
+            .background(Color.orange.opacity(0.2))
+            .cornerRadius(8)
     }
 }
