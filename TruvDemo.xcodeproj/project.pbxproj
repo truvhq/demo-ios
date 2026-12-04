@@ -37,6 +37,7 @@
 		0779936727BE67E5007B18DF /* Notification+Additions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0779936627BE67E5007B18DF /* Notification+Additions.swift */; };
 		2882A29029A57DC1006DD1EE /* CreateUserRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2882A28F29A57DC1006DD1EE /* CreateUserRequest.swift */; };
 		2882A29229A57E0E006DD1EE /* CreateUserResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2882A29129A57E0E006DD1EE /* CreateUserResponse.swift */; };
+		2ADA1C1D30C33F6E0033747F /* TruvSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 2ADA1C1C30C33F6E0033747F /* TruvSDK */; };
 		A721E1F72B7A9E7B00591E2F /* AddNewSettingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A721E1F62B7A9E7B00591E2F /* AddNewSettingView.swift */; };
 		A721E1FA2B7AA22600591E2F /* SettingsHostingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A721E1F92B7AA22600591E2F /* SettingsHostingController.swift */; };
 		A721E1FC2B7AA60200591E2F /* AddNewSettingHostingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A721E1FB2B7AA60200591E2F /* AddNewSettingHostingController.swift */; };
@@ -46,7 +47,6 @@
 		A76C52052B792DEF00E50468 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A76C52042B792DEF00E50468 /* SettingsView.swift */; };
 		A76C52082B792F1B00E50468 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A76C52072B792F1B00E50468 /* SettingsViewModel.swift */; };
 		AA00000127B1A6C5007B18DF /* OrderProductViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000027B1A6C5007B18DF /* OrderProductViewController.swift */; };
-		AFDEF1B32FEB314E005D2C52 /* TruvSDK in Frameworks */ = {isa = PBXBuildFile; productRef = AFDEF1B22FEB314E005D2C52 /* TruvSDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -98,7 +98,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AFDEF1B32FEB314E005D2C52 /* TruvSDK in Frameworks */,
+				2ADA1C1D30C33F6E0033747F /* TruvSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -305,7 +305,7 @@
 			);
 			name = "Truv Demo";
 			packageProductDependencies = (
-				AFDEF1B22FEB314E005D2C52 /* TruvSDK */,
+				2ADA1C1C30C33F6E0033747F /* TruvSDK */,
 			);
 			productName = TruvDemo;
 			productReference = 0731CBEB279DC3B700B1E531 /* Truv Demo.app */;
@@ -336,7 +336,7 @@
 			);
 			mainGroup = 0731CBE2279DC3B700B1E531;
 			packageReferences = (
-				AFDEF1B12FEB314E005D2C52 /* XCRemoteSwiftPackageReference "ios-sdk" */,
+				2ADA1C1B30C33F6E0033747F /* XCRemoteSwiftPackageReference "ios-sdk" */,
 			);
 			productRefGroup = 0731CBEC279DC3B700B1E531 /* Products */;
 			projectDirPath = "";
@@ -544,16 +544,17 @@
 				DEVELOPMENT_TEAM = 3HHM2RZ73P;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TruvDemo/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.12.0;
+				MARKETING_VERSION = 2.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Truv.TruvDemoIOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -572,16 +573,17 @@
 				DEVELOPMENT_TEAM = 3HHM2RZ73P;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TruvDemo/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.12.0;
+				MARKETING_VERSION = 2.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Truv.TruvDemoIOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -614,20 +616,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		AFDEF1B12FEB314E005D2C52 /* XCRemoteSwiftPackageReference "ios-sdk" */ = {
+		2ADA1C1B30C33F6E0033747F /* XCRemoteSwiftPackageReference "ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/truvhq/ios-sdk.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.12.0;
+				minimumVersion = 2.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		AFDEF1B22FEB314E005D2C52 /* TruvSDK */ = {
+		2ADA1C1C30C33F6E0033747F /* TruvSDK */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = AFDEF1B12FEB314E005D2C52 /* XCRemoteSwiftPackageReference "ios-sdk" */;
+			package = 2ADA1C1B30C33F6E0033747F /* XCRemoteSwiftPackageReference "ios-sdk" */;
 			productName = TruvSDK;
 		};
 /* End XCSwiftPackageProductDependency section */
