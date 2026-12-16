@@ -621,7 +621,7 @@
 			repositoryURL = "https://github.com/truvhq/ios-sdk.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = "2.0.1-rc.2";
+				minimumVersion = "2.0.1-rc.3";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
