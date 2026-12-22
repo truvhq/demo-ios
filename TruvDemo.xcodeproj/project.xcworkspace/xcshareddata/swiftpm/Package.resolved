@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/truvhq/ios-sdk.git",
       "state" : {
-        "revision" : "f9f38d41338662f7d6942069a0d09e093b8f8614",
-        "version" : "2.0.0"
+        "revision" : "43b0ef8247c26e4f122172ff795deefc5a075fae",
+        "version" : "2.0.1"
       }
     }
   ],
